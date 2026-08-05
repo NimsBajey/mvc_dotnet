@@ -1,0 +1,81 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"]</title>
+
+    <style>
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background: #f4f4f4;
+            }
+
+            header {
+                background: #0078D4;
+                color: white;
+                padding: 20px;
+                text-align: center;
+            }
+
+            main {
+                max-width: 800px;
+                margin: 40px auto;
+                background: white;
+                padding: 30px;
+                border-radius: 8px;
+                box-shadow: 0 2px 8px rgba(0,0,0,.1);
+            }
+
+            .btn {
+                display: inline-block;
+                margin-top: 20px;
+                padding: 10px 20px;
+                background: #0078D4;
+                color: white;
+                text-decoration: none;
+                border-radius: 5px;
+            }
+
+            .btn:hover {
+                background: #005a9e;
+            }
+
+            footer {
+                text-align: center;
+                padding: 20px;
+                color: #666;
+                margin-top: 40px;
+            }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+    </header>
+
+    <main>
+        <h2>Hello, ASP.NET Core MVC!</h2>
+
+        <p>
+            This is a simple Razor view. You can customize this page to display
+            your application's content.
+        </p>
+
+        <a asp-controller="Home" asp-action="Index" class="btn">
+            Refresh Page
+        </a>
+    </main>
+
+    <footer>
+        &copy; @DateTime.Now.Year My Website
+    </footer>
+
+</body>
+</html>

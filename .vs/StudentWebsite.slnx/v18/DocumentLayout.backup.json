@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nishan\\StudentWebsite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{629B5C8F-2DA9-40BA-A4BE-AD7C00828851}|StudentWebsite\\StudentWebsite.csproj|d:\\nishan\\studentwebsite\\studentwebsite\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629B5C8F-2DA9-40BA-A4BE-AD7C00828851}|StudentWebsite\\StudentWebsite.csproj|solutionrelative:studentwebsite\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629B5C8F-2DA9-40BA-A4BE-AD7C00828851}|StudentWebsite\\StudentWebsite.csproj|d:\\nishan\\studentwebsite\\studentwebsite\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{629B5C8F-2DA9-40BA-A4BE-AD7C00828851}|StudentWebsite\\StudentWebsite.csproj|solutionrelative:studentwebsite\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{629B5C8F-2DA9-40BA-A4BE-AD7C00828851}|StudentWebsite\\StudentWebsite.csproj|d:\\nishan\\studentwebsite\\studentwebsite\\views\\student\\studentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{629B5C8F-2DA9-40BA-A4BE-AD7C00828851}|StudentWebsite\\StudentWebsite.csproj|solutionrelative:studentwebsite\\views\\student\\studentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentDetails.cshtml",
+              "DocumentMoniker": "D:\\Nishan\\StudentWebsite\\StudentWebsite\\Views\\Student\\StudentDetails.cshtml",
+              "RelativeDocumentMoniker": "StudentWebsite\\Views\\Student\\StudentDetails.cshtml",
+              "ToolTip": "D:\\Nishan\\StudentWebsite\\StudentWebsite\\Views\\Student\\StudentDetails.cshtml",
+              "RelativeToolTip": "StudentWebsite\\Views\\Student\\StudentDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-05T07:16:13.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "D:\\Nishan\\StudentWebsite\\StudentWebsite\\Models\\StudentModel.cs",
+              "RelativeDocumentMoniker": "StudentWebsite\\Models\\StudentModel.cs",
+              "ToolTip": "D:\\Nishan\\StudentWebsite\\StudentWebsite\\Models\\StudentModel.cs",
+              "RelativeToolTip": "StudentWebsite\\Models\\StudentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T07:11:35.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Nishan\\StudentWebsite\\StudentWebsite\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentWebsite\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\Nishan\\StudentWebsite\\StudentWebsite\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentWebsite\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T07:07:09.078Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
